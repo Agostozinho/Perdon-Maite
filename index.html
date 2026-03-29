@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Maite 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      color: #2c3e50;
+      transition: background-color 0.8s ease;
+      overflow-x: hidden;
+    }
+    .screen-white { background-color: #ffffff; }
+    .screen-pink { background-color: #f7e0e7; }
+    h2 {
+      margin-bottom: 20px;
+      color: #555;
+      font-weight: 300;
+      letter-spacing: 1px;
+      font-size: 1.2rem;
+      padding: 0 15px;
+    }
+    .screen {
+      display: none;
+      animation: fadeIn 0.8s ease-in-out;
+      width: 100%;
+      max-width: 500px;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .active { display: block; }
+    .main-img {
+      width: 100%;
+      max-width: 280px;
+      height: auto;
+      cursor: pointer;
+    }
+    .card {
+      background: #ffffff;
+      padding: 40px 30px;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      width: 95%;
+      max-width: 900px;
+      text-align: left;
+      margin: 0 auto;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+      line-height: 1.6;
+      position: relative;
+      box-sizing: border-box;
+    }
+    .card h3 {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.6em;
+      margin-bottom: 20px;
+      color: #1a1a1a;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 10px;
+    }
+    .card p {
+      font-family: 'EB Garamond', serif;
+      font-size: 1.15em;
+      color: #333;
+      margin-bottom: 15px;
+      text-align: justify;
+      white-space: pre-line;
+    }
+    .signature {
+      text-align: right;
+      font-style: italic;
+      margin-top: 25px;
+      font-size: 1.1em;
+    }
+    .card-corner-img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 50%;
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      border: 2px solid white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .card-img-final {
+      width: 70px;
+      display: block;
+      margin: 20px auto 0;
+      opacity: 0.8;
+    }
+    .return-btn {
+      margin-top: 30px;
+      padding: 12px 25px;
+      background: #ff4f81;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.9em;
+    }
+    @media (min-width: 1024px) {
+      h2 { font-size: 1.6rem; }
+      .screen { max-width: 900px; }
+      .card { padding: 60px 80px; width: 100%; }
+      .card h3 { font-size: 1.8em; }
+      .card p { font-size: 1.25em; }
+      .card-corner-img { width: 80px; height: 80px; top: 20px; right: 20px; }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="screen-white">
+
+  <div class="screen active" id="screen1">
+    <h2>Tengo algo importante que decirte...</h2>
+    <img src="https://i.pinimg.com/736x/ff/f5/09/fff50907173be3563c30d60e1baa6cbc.jpg" class="main-img" onclick="nextScreen(2)">
+    <p style="font-size: 0.8em; color: #aaa; margin-top:15px;">(Toca la imagen)</p>
+  </div>
+
+  <div class="screen" id="screen2">
+    <h2>No sabía cómo empezar</h2>
+    <img src="https://i.pinimg.com/736x/08/8a/d8/088ad89bd98763783954b4aa5b957f89.jpg" class="main-img" onclick="nextScreen(3)">
+  </div>
+
+  <div class="screen" id="screen3">
+    <h2>Pero necesitaba que lo supieras</h2>
+    <img src="https://i.pinimg.com/736x/0b/97/89/0b978918f0efa0174a6e72d67f2c442a.jpg" class="main-img" onclick="nextScreen(4)">
+  </div>
+
+  <div class="screen" id="screen4">
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/40/0d/cf/400dcf7b1230e9e6ca787fa30a66c924.jpg" alt="Esquina" class="card-corner-img">
+      <h3>Mi querida Maite,</h3>
+      <p>Escribo estas palabras para pedirte perdón de la forma más sincera y para expresarte todo lo que siento. Sé que el cansancio o la falta de sueño no son excusas válidas; tuve que estar ahí para jugar con vos y no dejarte sola. Reconozco mi error y me duele haber fallado nuevamente al quedarme dormido, dejándote esperando. No busco justificarme, solo quiero asumir mi responsabilidad y afrontar las consecuencias de mis actos.
+
+      Quiero que sepas que, incluso cuando no estoy con vos, estás en mi mente todo el tiempo. Sos mi primer pensamiento en el día y el último en la noche. En muy poco tiempo me hiciste sentir cosas que no sentía en años, y no te das una idea de lo mucho que te quiero. Me lastima profundamente haberte fallado; siento un dolor desgarrador en el pecho al saber que te lastimé, y acepto que estés molesta, es el resultado de no haber cuidado nuestro momento.
+
+      Me haces inmensamente feliz, Maite. Me encantas en todos los sentidos y, aunque me cueste expresar lo que siento, lo que siento por vos es genuino e intenso. Lo que más deseo en el universo es verte sonreír y escuchar esa risa tuya que me llena de alegría.
+
+      Estoy totalmente arrepentido. Por favor, no permitas que este error nos aleje; te pido perdón desde lo más profundo de mi ser y te doy mi palabra de que voy a esforzarme para que nada parecido vuelva a pasar. Te quiero muchísimo Maite.</p>
+      
+      <p class="signature">— Con todo mi amor.</p>
+      <img src="https://i.pinimg.com/736x/40/0d/cf/400dcf7b1230e9e6ca787fa30a66c924.jpg" class="card-img-final">
+    </div>
+    <button class="return-btn" onclick="nextScreen(1)">Volver al inicio 🔄</button>
+  </div>
+
+  <script>
+    function nextScreen(num) {
+      document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+      const body = document.body;
+      if (num === 4) {
+        body.classList.replace('screen-white', 'screen-pink');
+      } else {
+        body.classList.replace('screen-pink', 'screen-white');
+      }
+      document.getElementById('screen' + num).classList.add('active');
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>
